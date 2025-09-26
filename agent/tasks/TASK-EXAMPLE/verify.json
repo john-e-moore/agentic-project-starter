@@ -1,0 +1,21 @@
+{
+  "tests": {
+    "passed": 0,
+    "failed": 0,
+    "new": []
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "types": {
+    "errors": 0
+  },
+  "build": {
+    "ok": false,
+    "time_s": 0
+  },
+  "examples": [],
+  "artifacts": [],
+  "notes": "Fill with verification summary after running checks"
+}

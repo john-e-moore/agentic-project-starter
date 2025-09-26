@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="260" viewBox="0 0 1180 260">
+  <style>
+    .box{fill:#fff;stroke:#111;stroke-width:2;rx:10;ry:10}
+    .arrow{stroke:#111;stroke-width:2;fill:none;marker-end:url(#arrow)}
+    .label{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;font-size:16px}
+    .small{font-size:12px;fill:#333}
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#111"/>
+    </marker>
+  </defs>
+  <g transform="translate(20,40)">
+    <rect class="box" x="0" y="0" width="160" height="70"/>
+    <text class="label" x="80" y="40" text-anchor="middle">OBSERVE</text>
+  </g>
+  <g transform="translate(210,40)">
+    <rect class="box" x="0" y="0" width="160" height="70"/>
+    <text class="label" x="80" y="40" text-anchor="middle">PLAN</text>
+  </g>
+  <g transform="translate(400,40)">
+    <rect class="box" x="0" y="0" width="160" height="70"/>
+    <text class="label" x="80" y="40" text-anchor="middle">ACT</text>
+  </g>
+  <g transform="translate(590,40)">
+    <rect class="box" x="0" y="0" width="160" height="70"/>
+    <text class="label" x="80" y="40" text-anchor="middle">VERIFY</text>
+  </g>
+  <g transform="translate(780,40)">
+    <rect class="box" x="0" y="0" width="160" height="70"/>
+    <text class="label" x="80" y="40" text-anchor="middle">REPORT</text>
+  </g>
+  <g transform="translate(970,40)">
+    <rect class="box" x="0" y="0" width="160" height="70"/>
+    <text class="label" x="80" y="40" text-anchor="middle">GATE</text>
+  </g>
+  <path class="arrow" d="M180,75 L210,75"/>
+  <path class="arrow" d="M370,75 L400,75"/>
+  <path class="arrow" d="M560,75 L590,75"/>
+  <path class="arrow" d="M750,75 L780,75"/>
+  <path class="arrow" d="M940,75 L970,75"/>
+  <text class="small" x="100" y="135" text-anchor="middle">Load spec, task, diffs, logs</text>
+  <text class="small" x="290" y="135" text-anchor="middle">Write small step plan + acceptance</text>
+  <text class="small" x="480" y="135" text-anchor="middle">Apply minimal diffs mapped to plan</text>
+  <text class="small" x="670" y="135" text-anchor="middle">Run tests/lint/build/smoke; parse logs</text>
+  <text class="small" x="860" y="135" text-anchor="middle">Summarize changes/evidence/risks</text>
+  <text class="small" x="1050" y="135" text-anchor="middle">Human approval → commit/PR</text>
+  <path class="arrow" d="M1050,110 C1050,200 130,200 130,110"/>
+</svg>
